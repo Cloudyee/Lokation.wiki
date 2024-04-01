@@ -4,7 +4,7 @@
 🤟 test
 </summary>
 <ul>
-<li><a> ✔️  test </a> </li>
-<li><a> ❤️  test </a> </li>
+<li><a href = "https://github.com/Cloudyee/Lokation/wiki/Test"> ✔️  test </a> </li>
+<li><a href = "https://github.com/Cloudyee/Lokation/wiki/Test"> ❤️  test </a> </li>
 </ul>
 </details>
