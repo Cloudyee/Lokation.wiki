@@ -7,5 +7,6 @@
 <ul>
 <li><a href = "https://github.com/Cloudyee/Lokation/wiki/Test"> ✔️  test </a> </li>
 <li><a href = "https://github.com/Cloudyee/Lokation/wiki/Test"> ❤️  test </a> </li>
+<li><a> 😮  </a></li>
 </ul>
 </details>
